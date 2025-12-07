@@ -1,5 +1,9 @@
 # React + TypeScript + Vite
 
+> [!NOTE]
+> This project is a test project for AI coding.
+> [日本語のREADMEはこちら](./README.ja.md)
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
