@@ -1,0 +1,37 @@
+.resizable-split {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+}
+
+.split-top,
+.split-bottom {
+    overflow: hidden;
+    position: relative;
+}
+
+.split-divider {
+    height: 6px;
+    background-color: var(--color-bg-primary);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+    cursor: row-resize;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    transition: background-color 0.2s;
+}
+
+.split-divider:hover {
+    background-color: var(--color-border);
+}
+
+.drag-handle {
+    width: 32px;
+    height: 4px;
+    background-color: var(--color-text-secondary);
+    border-radius: 2px;
+    opacity: 0.5;
+}

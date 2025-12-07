@@ -1,0 +1,64 @@
+.empty-state {
+    color: var(--color-text-tertiary);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    font-size: 1.1rem;
+    gap: var(--spacing-2);
+}
+
+.grid-cell-content {
+    padding: 0 8px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-variant-numeric: tabular-nums;
+    /* Monospaced numbers */
+}
+
+.row-header-cell {
+    background-color: var(--color-bg-surface);
+    border-right: 1px solid var(--color-border);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-secondary);
+    font-size: 0.75rem;
+    font-family: var(--font-mono);
+    font-weight: 500;
+}
+
+/* React Data Grid Overrides */
+.rdg {
+    border: none !important;
+    background-color: var(--color-bg-canvas) !important;
+    color: var(--color-text-primary) !important;
+    font-family: var(--font-sans);
+    font-size: 13px;
+
+    /* Variable overrides for RDG */
+    --rdg-color: var(--color-text-primary);
+    --rdg-border-color: var(--color-border);
+    --rdg-summary-border-color: var(--color-border);
+    --rdg-background-color: var(--color-bg-canvas);
+    --rdg-header-background-color: var(--color-bg-surface);
+    --rdg-row-hover-background-color: var(--color-bg-surface-hover);
+}
+
+.rdg-cell {
+    border-right: 1px solid var(--color-border) !important;
+    border-bottom: 1px solid var(--color-border) !important;
+}
+
+.rdg-header-row {
+    background-color: var(--color-bg-surface) !important;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    border-bottom: 1px solid var(--color-border);
+}
